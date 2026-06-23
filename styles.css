@@ -264,6 +264,10 @@ section{padding:74px 0}
   .nv-ann{font-size:11px;gap:8px}
   .nv-live__head{font-size:28px}
 }
+@media(max-width:760px){
+  [style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important}
+  .nv-live{flex-wrap:wrap}
+}
 @media (prefers-reduced-motion: reduce){
   *{animation:none!important;scroll-behavior:auto!important}
   .nv-rise{opacity:1;transform:none}
